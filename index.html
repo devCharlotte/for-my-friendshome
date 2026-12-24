@@ -94,6 +94,7 @@
       <section class="panel reg fsec" id="subPanel" data-sec="sub">
         <h2>메일링 서비스 구독</h2>
         <p class="ext" style="margin:0 0 6px">받고 싶은 조건을 아래에서 고르세요. 위 필터와 같이 바뀌어요. 매일 새벽 5시 업데이트 뒤 새 공고, 일정이 바뀐 공고, 새 호실이 있으면 한 통으로 보내고, 없는 날은 보내지 않습니다.</p>
+        <p class="paused"><b>구독자 추가 신청 일시 중단</b> 지금은 새 구독 신청을 잠시 받지 않아요. 다시 받게 되면 이 자리에 알려 드릴게요.</p>
         <div class="subpick" id="subPick"></div>
         <div style="font-weight:600;font-size:13px;margin-top:10px">이 조건으로 구독해요</div>
         <ul class="check" id="subConds" style="margin-top:2px"></ul>
@@ -101,12 +102,14 @@
           <label>이름 (메일 첫 줄에 들어가요)<input type="text" id="mailName" placeholder="예: 이순신" autocomplete="nickname"></label>
           <label>받을 이메일<input type="email" id="mailAddr" placeholder="예: sunsin@example.com" autocomplete="email"></label>
         </div>
+        <p class="paused"><b>학교, 직장 추가 신청도 일시 중단</b> 지도에 장소를 추가하는 신청도 잠시 받지 않아요.</p>
         <label class="tog"><input type="checkbox" id="placeOn"><span>내 학교나 직장도 지도에 추가해 주세요 (원할 때만)</span></label>
         <div id="placeWrap" hidden>
           <label>추가할 학교나 직장<input type="text" id="mailPlace" placeholder="예: 성북구청, SK서린빌딩"></label>
           <p class="ext" style="margin:4px 0 0">운영자가 위치를 확인해서 지도에 ◆(학교)나 ■(직장)로 추가해요. 지도에는 장소 이름만 보이고 누가 신청했는지는 나오지 않아요.</p>
         </div>
         <input type="text" id="mailHoney" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px">
+        <p class="paused"><b>구독 신청 일시 중단</b> 아래 버튼으로 보내는 신청은 지금 받지 않아요.</p>
         <button class="btn" id="mailSend" style="margin-top:10px;width:100%">구독 신청</button>
         <p class="ext" id="mailCopied" style="margin:6px 0 0"></p>
         <p class="ext" style="margin:8px 0 0">메일에는 공고 제목, 접수 기간, 구, 호실 수, 보증금과 월세, 자격 기준, 사이트와 공식 공고 링크가 들어가요.</p>
